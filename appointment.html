@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Well Being Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Well Being Hospital</h1>
+    <p>Schedule Your Visit Online Instantly</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="doctors.html">Doctors</a>
+    <a href="appointment.html">Appointment</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="floating-heart">
+    <img src="images/images-8.jpg" alt="Heart">
+</div>
+
+<div class="container">
+    <div class="form-container">
+        <h2>Book an Appointment</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 20px; font-size: 0.9rem;">
+            Please fill in your details below. Our desk team will call you to confirm your slot.
+        </p>
+        
+        <form action="success.html" method="GET">
+            
+            <label for="patient-name">Patient Full Name *</label>
+            <input type="text" id="patient-name" name="name" placeholder="Enter your full name" required>
+
+            <label for="patient-phone">Mobile Number *</label>
+            <input type="tel" id="patient-phone" name="phone" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" required>
+
+            <label for="department">Select Department *</label>
+            <select id="department" name="department" required>
+                <option value="" disabled selected>-- Choose a Specialty --</option>
+                <option value="cardiology">Cardiology (Heart Care)</option>
+                <option value="dermatology">Dermatology (Skin Care)</option>
+                <option value="orthopedics">Orthopedics (Bone & Joint)</option>
+                <option value="general">General Medicine</option>
+                <option value="gynecology">Gynecology (Women's Health)</option>
+            </select>
+
+            <label for="doctor">Select Specialist *</label>
+            <select id="doctor" name="doctor" required>
+                <option value="" disabled selected>-- Choose Your Doctor --</option>
+                <option value="dr-naresh">Dr. Naresh J (Cardiologist)</option>
+                <option value="dr-madan">Dr. Madan Kumar (Dermatologist)</option>
+                <option value="dr-priya">Dr. Priya (Dermatologist)</option>
+                <option value="dr-anushiya">Dr. Anushiya (Orthopedic Specialist)</option>
+                <option value="dr-gulgul">Dr. Gulgul Kumar (Orthopedic Surgeon)</option>
+                <option value="dr-sivanandham">Dr. Sivanandham (General Physician)</option>
+                <option value="dr-kannagi">Dr. Kannagi (Gynecologist)</option>
+            </select>
+
+            <div style="display: flex; gap: 15px; margin-top: 12px;">
+                <div style="flex: 1;">
+                    <label for="appointment-date" style="margin-top: 0;">Preferred Date *</label>
+                    <input type="date" id="appointment-date" name="date" required>
+                </div>
+                <div style="flex: 1;">
+                    <label for="appointment-time" style="margin-top: 0;">Preferred Time *</label>
+                    <input type="time" id="appointment-time" name="time" required>
+                </div>
+            </div>
+
+            <label for="notes">Brief Description of Symptoms</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Describe your health concern (optional)..."></textarea>
+
+            <button type="submit">Confirm Appointment Registration</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    © 2026 Well Being Hospital
+</footer>
+
+</body>
+</html>
